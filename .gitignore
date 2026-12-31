@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 node_modules/
 
+=======
+>>>>>>> 6c6051543da933d2243559fa97bcd7be913b3b4d
 # Firebase build and deployment files
 /firebase-debug.log
 /firebase-debug.*.log
