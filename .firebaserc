@@ -1,5 +1,17 @@
-{
+﻿{
   "projects": {
     "default": "emilee-zetty-jewelery"
+  },
+  "targets": {
+    "emilee-zetty-jewelery": {
+      "hosting": {
+        "jewelry": [
+          "emilee-zetty-jewelry"
+        ],
+        "jewelery": [
+          "emilee-zetty-jewelery"
+        ]
+      }
+    }
   }
 }
